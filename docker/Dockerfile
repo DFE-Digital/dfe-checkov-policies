@@ -1,4 +1,4 @@
-FROM bridgecrew/checkov@sha256:41c4701c6a56d8952e5aba7a420f871c8b70b57da94eb4f142dcdf7295bb0be3 AS base
+FROM bridgecrew/checkov@sha256:acd111fb24e3d81856817aa2fbd113f39f0d40fcc895fb7670e5421731a053bc AS base
 
 COPY policies/common /opt/policies
 COPY docker/entrypoint.sh /entrypoint.sh
